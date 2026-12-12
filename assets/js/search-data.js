@@ -476,6 +476,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_13/";
+            },},{id: "news-imperial-seeds-for-success-fund-is-awarded",
+          title: 'Imperial Seeds for Success Fund is awarded!',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_15/";
             },},{id: "projects-biomechatronic-modelling-and-control",
           title: 'Biomechatronic Modelling and Control',
           description: "Physics-based modelling and model-based control of compliant and deformable robotic systems",
