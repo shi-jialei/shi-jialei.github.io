@@ -12,11 +12,8 @@ This prize recognises exceptional doctoral research and outstanding contribution
 
 I am grateful to my PhD supervisor, Prof. Helge Wurdemann, and my colleagues at UCL for their invaluable guidance and support throughout my doctoral journey.
 
-<div class="row justify-content-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid 
-            path="assets/img/Thesis-PhD_award.jpg"
-            class="img-fluid rounded z-depth-1"
-            zoomable=true %}
-    </div>
+<div class="row mt-3">
+  <div class="col-sm mt-3 mt-md-0">
+    <img class="img-fluid rounded z-depth-1" src="/assets/img/Thesis-PhD_award.jpg" alt="Prize certificate" data-zoomable>
+  </div>
 </div>
