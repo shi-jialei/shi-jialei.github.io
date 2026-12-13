@@ -428,8 +428,8 @@ ninja.data = [{
           section: "News",},{id: "news-i-receive-ieee-ra-l-outstanding-reviewer-award-2025",
           title: 'I receive IEEE RA-L Outstanding Reviewer Award (2025)!',
           description: "",
-          section: "News",},{id: "news-announcement-3",
-          title: 'Announcement_3',
+          section: "News",},{id: "news-my-thesis-received-2024-25-highly-commended-doctoral-thesis-prize",
+          title: 'My Thesis received 2024-25 highly commended doctoral thesis prize!',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_3/";
