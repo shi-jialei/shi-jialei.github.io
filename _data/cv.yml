@@ -15,8 +15,9 @@ cv:
         highlights:
           - Led the development of a soft robotic colonoscope from concept to in vivo validation.
           - Coordinated multidisciplinary collaborations involving engineers and clinicians.
-          - Published first-author papers in IEEE Transactions on Robotics and secured a patent.
-          - Awarded £70,000 in UKRI Impact Acceleration Account funding as Researcher Co-Investigator and co-applicant.
+          - Published first-author papers in IEEE Transactions on Robotics and contributed to patent applications.
+          - Secured £4,800 from the Imperial Seeds for Success Fund as Principal Investigator.
+          - Secured £70,000 in UKRI Impact Acceleration Account funding as Researcher Co-Investigator and co-applicant.
           - Supervised undergraduate, MSc, and PhD researchers.
 
       - company: University College London
@@ -54,26 +55,25 @@ cv:
         courses: "Thesis: Static Modelling and Control for Pneumatic-Driven Soft Continuum Robots"
         highlights:
           - Developed analytical modelling and control frameworks for soft continuum robots.
-          - Designed miniature fibre-reinforced soft manipulators.
-          - Awarded a £140,000 departmental scholarship.
+          - Designed miniature fibre-reinforced soft robotic manipulators.
+          - Awarded the UCL Dean's Prize Research Scholarship (totalling £140,000).
           - Selected for RSS Pioneers 2024.
-          - Awarded the UCL Dean's Prize Research Scholarship.
           - Received the UCL Mechanical Engineering Highly Commended PhD Thesis Award.
-          
-      - institution: Tsinghua Univeristy
-        studyType: Visiting Master Student
+
+      - institution: Tsinghua University
+        studyType: Visiting Master's Student
         start_date: 2017-12
         end_date: 2019-06
         highlights:
-          - Led the system integration, and adaptive backstepping control strategy of an electro-hydraulic brake-by-wire system.
-          - (Co-)authored 7 peer-reviewed publications in leading journals, including IEEE/ASME T-Mech and Mechanical Systems and Signal Processing
-          
+          - Led the system integration and development of adaptive backstepping control strategies for an electro-hydraulic brake-by-wire system.
+          - Authored or co-authored seven peer-reviewed publications in leading journals, including IEEE/ASME Transactions on Mechatronics and Mechanical Systems and Signal Processing.
+
       - institution: Beijing Institute of Technology
         studyType: Master of Engineering
         start_date: 2017-09
         end_date: 2019-06
         highlights:
-          - Graduated with a GPA of 82.2/100 (equiv. Distinction).
+          - Graduated with a GPA of 82.2/100 (equivalent to Distinction).
           - Awarded the First Prize Postgraduate Scholarship (top 10%) for outstanding academic performance.
 
       - institution: Harbin Institute of Technology
@@ -81,22 +81,21 @@ cv:
         start_date: 2013-09
         end_date: 2017-06
         highlights:
-          - Ranked first out of 90 students for graduate-school recommendation.
+          - Ranked 1st out of 90 students for graduate-school recommendation.
           - Served as Team Leader of the HIT Racing Team.
           - Won the Formula Student Electric China Championship.
           - Received the Best Electrical System Design Award at Student Formula Japan.
 
     Selected Honours & Awards:
-
       - title: IEEE RAS Healthcare and Medical Robotics Cross-TC Best Paper Award
         date: "2026"
         awarder: IEEE Robotics and Automation Society (IEEE RAS)
-        
+
       - title: IEEE Transactions on Robotics King-Sun Fu Memorial Best Paper Award — Honorable Mention
         date: "2026"
         awarder: IEEE Transactions on Robotics
-        
-      - title: IEEE RoboSoft In-pipe Locomotion Competition — Second Prize 
+
+      - title: IEEE RoboSoft In-pipe Locomotion Competition — Second Prize
         date: "2026"
         awarder: IEEE International Conference on Soft Robotics
 
@@ -129,6 +128,14 @@ cv:
         awarder: Student Formula Japan
 
     Research Grants:
+      - name: "DREAM: Dielectric Artificial Muscles for Adaptive Musculoskeletal Rehabilitation Robots"
+        summary: Imperial College London Seeds for Success Fund totalling £4,800.
+        highlights:
+          - Principal Investigator (PI).
+          - Led proposal conception and development.
+        start_date: 2026-12
+        end_date: 2027-09
+
       - name: Self-propelled Robotic Endoscope
         summary: UKRI Impact Acceleration Account funding totalling £70,000.
         highlights:
@@ -154,16 +161,20 @@ cv:
           - Supported collaborative research at Inria Lille on modelling and control of soft robots.
         start_date: 2023-06
         end_date: 2023-09
-        
+
     Professional Service:
-      - name: Peer Review
+      - name: Journal and Conference Peer Review
         summary: >
-          Reviewer for The International Journal of Robotics Research, IEEE Transactions 
-          on Robotics, IEEE Robotics and Automation Letters, IEEE/ASME Transactions on Mechatronics, 
-          Soft Robotics, Hamlyn Symposium on Medical Robotics, ICRA, IROS, and RoboSoft; 
-          reviewer for the EPSRC New Investigator Award.
+          Reviewer for The International Journal of Robotics Research,
+          IEEE Transactions on Robotics, IEEE Robotics and Automation Letters,
+          IEEE/ASME Transactions on Mechatronics, Soft Robotics,
+          the Hamlyn Symposium on Medical Robotics, ICRA, IROS, and RoboSoft.
         start_date: 2019-09
         end_date: present
-        
+
+      - name: Research Funding Peer Review
+        summary: >
+          Reviewer for the EPSRC New Investigator Award.
+
     References:
       - name: Available upon request
