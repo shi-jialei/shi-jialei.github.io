@@ -428,10 +428,12 @@ ninja.data = [{
           section: "News",},{id: "news-i-receive-ieee-ra-l-outstanding-reviewer-award-2025",
           title: 'I receive IEEE RA-L Outstanding Reviewer Award (2025)!',
           description: "",
-          section: "News",},{id: "news-my-thesis-is-awarded-as-runner-up-for-the-2025-ucl-mechanical-engineering-outstanding-phd-thesis",
-          title: 'My Thesis is awarded as runner-up for the 2025 UCL Mechanical Engineering Outstanding...',
+          section: "News",},{id: "news-announcement-3",
+          title: 'Announcement_3',
           description: "",
-          section: "News",},{id: "news-my-paper-on-soft-growing-robot-is-accepted-by-the-t-ro",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_3/";
+            },},{id: "news-my-paper-on-soft-growing-robot-is-accepted-by-the-t-ro",
           title: 'My paper on soft growing robot is accepted by the T-RO!',
           description: "",
           section: "News",handler: () => {
